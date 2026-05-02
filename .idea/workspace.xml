@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="04d5a98d-ae6d-4440-873a-c43c972a1bb8" name="Changes" comment="last update">
+      <change beforePath="$PROJECT_DIR$/../QA_50_32_Start" beforeDir="false" afterPath="$PROJECT_DIR$/../QA_50_32_Start" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="97" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="QA_50_32_IlCarro_Web_Api" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="QA_50_32_IlCarro_Web_Api" type="f1a62948:ProjectNode" />
+                <item name="Run Configurations" type="7b0102dc:RunConfigurationsNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;IlyaQaTest&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/IlyaQaTest/AutoProjects.git&quot;,
+    &quot;accountId&quot;: &quot;aa45b8c1-4334-409c-83d6-f27cfd012e14&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="38LcYrSPrYlZQv5md9l4C7sLqxQ" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.AddNewCarTests.addNewCarPositiveTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build QA_50_32_IlCarro_Web_Api.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.LoginTests.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.LoginTests.loginNegativeTest_WrongPassword_WOSpecSymbol.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.LoginTests.loginPositiveTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.LoginTests.loginPositiveTest_WithPopUpPage.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.LoginTests.registrationPositiveTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.NavigationTests.IconsNavigationTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.NavigationTests.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.NavigationTests.iconFacebookNavigationTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.NavigationTests.iconInstagramNavigationTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.NavigationTests.iconSlackNavigationTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.NavigationTests.iconTelegramNavigationTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.NavigationTests.iconVkNavigationTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.QA_50_32_IlCarro_Web_Api [smoke_tests].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.RegistrationTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.RegistrationTest.registerAndThenLogin.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.RegistrationTest.registerPositiveTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.RegistrationTest.registrationPositiveTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.RegistrationTest.registrationPositiveTest_WithFaker.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest_EmptyFieldCity.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest_EmptyFieldCityError.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest_LessCarThenDay.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest_WrongEndDate.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest_WrongFirstData.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest_WrongFirstDataMonth.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest_WrongFirstDataRequired.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarNegativeTest_WrongMonthFirstData.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarPositiveTest.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SearchCarTest.searchCarPositiveTestWithCalendar.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;TestNG.SearchPage.typeSearchNegativeFormDayMonthYear.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/AutoProjects/QA_50_32_IlCarro_Web_Api/build/resources/test/test_logs&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Problems&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\AutoProjects\QA_50_32_IlCarro_Web_Api\build\resources\test\test_logs" />
+      <recent name="C:\AutoProjects\QA_50_32_IlCarro_Web_Api\src\test\resources" />
+      <recent name="C:\AutoProjects\QA_50_32_IlCarro_Web_Api" />
+      <recent name="C:\AutoProjects\QA_50_32_IlCarro_Web_Api\src\test\resources\test_logs\resources" />
+      <recent name="C:\AutoProjects\QA_50_32_IlCarro_Web_Api\src\test\resources\test_logs" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\AutoProjects\QA_50_32_IlCarro_Web_Api\src\test\resources" />
+      <recent name="C:\AutoProjects\QA_50_32_IlCarro_Web_Api\src\test\resources\test_logs" />
+      <recent name="C:\AutoProjects\QA_50_32_IlCarro_Web_Api\src\test\properties" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Gradle.RegistrationTest.registrationPositiveTest">
+    <configuration name="QA_50_32_IlCarro_Web_Api [smoke_tests]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="smoke_tests" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="RegistrationTest.registrationPositiveTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ui_tests.RegistrationTest.registrationPositiveTest&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="RegistrationTest.registrationPositiveTest_WithFaker" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ui_tests.RegistrationTest.registrationPositiveTest_WithFaker&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="SearchCarTest.searchCarPositiveTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ui_tests.SearchCarTest.searchCarPositiveTest&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="SearchCarTest.searchCarPositiveTestWithCalendar" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;ui_tests.SearchCarTest.searchCarPositiveTestWithCalendar&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.RegistrationTest.registrationPositiveTest" />
+        <item itemvalue="Gradle.SearchCarTest.searchCarPositiveTestWithCalendar" />
+        <item itemvalue="Gradle.SearchCarTest.searchCarPositiveTest" />
+        <item itemvalue="Gradle.QA_50_32_IlCarro_Web_Api [smoke_tests]" />
+        <item itemvalue="Gradle.RegistrationTest.registrationPositiveTest_WithFaker" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.32098.37" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="04d5a98d-ae6d-4440-873a-c43c972a1bb8" name="Changes" comment="" />
+      <created>1768925505668</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768925505668</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Login Positive Test">
+      <option name="closed" value="true" />
+      <created>1768935849156</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1768935849156</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Login Positive Test plus lombok">
+      <option name="closed" value="true" />
+      <created>1768980629253</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1768980629253</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Registration test">
+      <option name="closed" value="true" />
+      <created>1769049621454</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1769049621454</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Registration positive test">
+      <option name="closed" value="true" />
+      <created>1769332851124</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1769332851124</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Registration positive test">
+      <option name="closed" value="true" />
+      <created>1769332939259</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1769332939259</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Registration positive test">
+      <option name="closed" value="true" />
+      <created>1770258956536</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1770258956536</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Registration positive test">
+      <option name="closed" value="true" />
+      <created>1770259272600</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1770259272600</updated>
+    </task>
+    <task id="LOCAL-00008" summary="LoginTests neg positive test">
+      <option name="closed" value="true" />
+      <created>1770259997836</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1770259997836</updated>
+    </task>
+    <task id="LOCAL-00009" summary="LoginTests neg positive test">
+      <option name="closed" value="true" />
+      <created>1770260214193</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1770260214193</updated>
+    </task>
+    <task id="LOCAL-00010" summary="LoginTests neg positive test">
+      <option name="closed" value="true" />
+      <created>1770261675834</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1770261675834</updated>
+    </task>
+    <task id="LOCAL-00011" summary="LoginTests neg positive test">
+      <option name="closed" value="true" />
+      <created>1770973541297</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1770973541297</updated>
+    </task>
+    <task id="LOCAL-00012" summary="logger">
+      <option name="closed" value="true" />
+      <created>1771147025142</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1771147025142</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Negative tests">
+      <option name="closed" value="true" />
+      <created>1771485027125</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1771485027125</updated>
+    </task>
+    <task id="LOCAL-00014" summary="WDListener and TestNGListener">
+      <option name="closed" value="true" />
+      <created>1771959214104</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1771959214106</updated>
+    </task>
+    <task id="LOCAL-00015" summary="let the car work type form">
+      <option name="closed" value="true" />
+      <created>1772814478075</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1772814478075</updated>
+    </task>
+    <task id="LOCAL-00016" summary="smoke_tests">
+      <option name="closed" value="true" />
+      <created>1773038543275</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1773038543275</updated>
+    </task>
+    <task id="LOCAL-00017" summary="smoke_tests">
+      <option name="closed" value="true" />
+      <created>1773157381532</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1773157381532</updated>
+    </task>
+    <task id="LOCAL-00018" summary="Readme">
+      <option name="closed" value="true" />
+      <created>1776671193595</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1776671193595</updated>
+    </task>
+    <task id="LOCAL-00019" summary="Merge remote-tracking branch 'github/master'">
+      <option name="closed" value="true" />
+      <created>1776671350725</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1776671350725</updated>
+    </task>
+    <task id="LOCAL-00020" summary="last update">
+      <option name="closed" value="true" />
+      <created>1776737919129</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1776737919129</updated>
+    </task>
+    <task id="LOCAL-00021" summary="last update">
+      <option name="closed" value="true" />
+      <created>1777707874128</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1777707874128</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Login Positive Test" />
+    <MESSAGE value="Login Positive Test plus lombok" />
+    <MESSAGE value="Registration test" />
+    <MESSAGE value="Registration positive test" />
+    <MESSAGE value="LoginTests neg positive test" />
+    <MESSAGE value="logger" />
+    <MESSAGE value="Negative tests" />
+    <MESSAGE value="WDListener and TestNGListener" />
+    <MESSAGE value="let the car work type form" />
+    <MESSAGE value="smoke_tests" />
+    <MESSAGE value="Readme" />
+    <MESSAGE value="Merge remote-tracking branch 'github/master'" />
+    <MESSAGE value="last update" />
+    <option name="LAST_COMMIT_MESSAGE" value="last update" />
+  </component>
+</project>

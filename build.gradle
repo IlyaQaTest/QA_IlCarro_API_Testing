@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+
+    implementation group: 'org.seleniumhq.selenium', name: 'selenium-java', version: '4.28.0'
+    implementation group: 'org.testng', name: 'testng', version: '7.10.2'
+
+    implementation 'net.datafaker:datafaker:2.5.2'
+
+    compileOnly 'org.projectlombok:lombok:1.18.30'
+    annotationProcessor 'org.projectlombok:lombok:1.18.30'
+    testCompileOnly 'org.projectlombok:lombok:1.18.30'
+    testAnnotationProcessor 'org.projectlombok:lombok:1.18.30'
+
+    implementation 'ch.qos.logback:logback-classic:1.5.18'
+
+
+}
+
+test {
+    useTestNG()
+}
+
+task smoke_tests(type: Test){
+    useTestNG(){
+        suites 'src/test/resources/smoke_tests.xml'
+    }
+}
